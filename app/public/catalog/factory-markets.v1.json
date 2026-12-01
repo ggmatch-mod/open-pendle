@@ -24,19 +24,19 @@
       42161
     ],
     "totalChains": 6,
-    "marketCount": 1056,
+    "marketCount": 1059,
     "quarantinedLogCount": 0
   },
   "chains": [
     {
       "chainId": 1,
       "complete": true,
-      "indexedThrough": 26528989,
-      "indexedThroughHash": "0x1d13232d99f2bc402334d68a6b470ad44cedcc9da77d5a2cf20e6571c844a338",
-      "indexedThroughTimestamp": 1796052491,
+      "indexedThrough": 26538295,
+      "indexedThroughHash": "0xcc9ab2a79b75b67364c3f61b1171989337a3286621255de4434ff112cce62e64",
+      "indexedThroughTimestamp": 1796164655,
       "reorgAnchor": {
-        "blockNumber": 26528734,
-        "blockHash": "0x78e66b13678817c881a60693d421c8466e545ff1c8460652027f97472fdc16fc"
+        "blockNumber": 26538040,
+        "blockHash": "0x4f0b7bb64ac2c36ce2392c2b49dc781b6275a256df21ca216c7965ebfb61c8d0"
       },
       "factories": [
         {
@@ -45,7 +45,7 @@
           "eventVersion": "v1",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26528989,
+          "indexedThrough": 26538295,
           "logCount": 38
         },
         {
@@ -54,7 +54,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26528989,
+          "indexedThrough": 26538295,
           "logCount": 56
         },
         {
@@ -63,7 +63,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26528989,
+          "indexedThrough": 26538295,
           "logCount": 13
         },
         {
@@ -72,7 +72,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26528989,
+          "indexedThrough": 26538295,
           "logCount": 335
         },
         {
@@ -81,7 +81,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26528989,
+          "indexedThrough": 26538295,
           "logCount": 252
         }
       ],
@@ -14668,12 +14668,12 @@
     {
       "chainId": 56,
       "complete": true,
-      "indexedThrough": 136640178,
-      "indexedThroughHash": "0x6e2591b9ea439694baeff2e944b79ec164b20e819c838a7d2e10e7ef46d17f33",
-      "indexedThroughTimestamp": 1796053371,
+      "indexedThrough": 136889328,
+      "indexedThroughHash": "0x8d449853617650f7221458079c6ccdb892cf81eeb6e109d1ca03f292ff48d331",
+      "indexedThroughTimestamp": 1796165534,
       "reorgAnchor": {
-        "blockNumber": 136639923,
-        "blockHash": "0xa157634c1edfd9041db694c82b6fd682417797bbe7317f92f17bbc82bac4631e"
+        "blockNumber": 136889073,
+        "blockHash": "0xff8901ab5aa578b60a2539c5c0c79dc2a840f0bf98e6e5f68bdafacd17447800"
       },
       "factories": [
         {
@@ -14682,7 +14682,7 @@
           "eventVersion": "v1",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 136640178,
+          "indexedThrough": 136889328,
           "logCount": 3
         },
         {
@@ -14691,7 +14691,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 136640178,
+          "indexedThrough": 136889328,
           "logCount": 2
         },
         {
@@ -14700,7 +14700,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 136640178,
+          "indexedThrough": 136889328,
           "logCount": 2
         },
         {
@@ -14709,7 +14709,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 136640178,
+          "indexedThrough": 136889328,
           "logCount": 32
         },
         {
@@ -14718,7 +14718,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 136640178,
+          "indexedThrough": 136889328,
           "logCount": 18
         }
       ],
@@ -15928,12 +15928,12 @@
     {
       "chainId": 143,
       "complete": true,
-      "indexedThrough": 126758815,
-      "indexedThroughHash": "0xcad6598e699f9c1de0f4ebef13a3c4b3f0822abb029ef78bf6d2ea2dc7fa562e",
-      "indexedThroughTimestamp": 1796053406,
+      "indexedThrough": 127129868,
+      "indexedThroughHash": "0x059b11209b79a68d3efbec1b942ca57d2014c65ab5b6a52b085900ab4f8c5fb6",
+      "indexedThroughTimestamp": 1796165575,
       "reorgAnchor": {
-        "blockNumber": 126758560,
-        "blockHash": "0x678cb5750cd0f8f95ebc92b38a74db673bcae0eba19cfe4943439c3e0fabec46"
+        "blockNumber": 127129613,
+        "blockHash": "0x48516c704c9c705cf2b61ee169a786e1d3bb7be5123123b9510111a8dcbf3c3d"
       },
       "factories": [
         {
@@ -15942,7 +15942,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 126758815,
+          "indexedThrough": 127129868,
           "logCount": 25
         }
       ],
@@ -16480,12 +16480,12 @@
     {
       "chainId": 8453,
       "complete": true,
-      "indexedThrough": 64315181,
-      "indexedThroughHash": "0xa7aa30991fb2c0d1c6074749110a2968a661df1b5a7d03c08c1e4f6967d1002e",
-      "indexedThroughTimestamp": 1796053411,
+      "indexedThrough": 64875996,
+      "indexedThroughHash": "0xf20685e7abb2c5b0569f40f398539b0c4b37b43490ada61534bc58b7ced963e5",
+      "indexedThroughTimestamp": 1796165574,
       "reorgAnchor": {
-        "blockNumber": 64314926,
-        "blockHash": "0x4a2bd3682a18ad3edfc112d38d42f73d6185cf0bf0e31796245bd9b3dc6a5ba1"
+        "blockNumber": 64875741,
+        "blockHash": "0x337231ecda76b3d008a49bb664d55944b9cf03c3fe88b2db7a13fb9154679555"
       },
       "factories": [
         {
@@ -16494,7 +16494,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 22350352,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 64315181,
+          "indexedThrough": 64875996,
           "logCount": 48
         },
         {
@@ -16503,11 +16503,11 @@
           "eventVersion": "v3+",
           "deploymentBlock": 37206684,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 64315181,
-          "logCount": 40
+          "indexedThrough": 64875996,
+          "logCount": 43
         }
       ],
-      "marketCount": 88,
+      "marketCount": 91,
       "quarantinedLogCount": 0,
       "errors": [],
       "markets": [
@@ -18358,18 +18358,81 @@
           "yt": "0xda55e24f67ba2f2a21a5755d9ca062cc33752d58",
           "sy": "0xc1b5c7ad9c6e9e09aa90b0fb1540438390e1c444",
           "createdAt": 1794824718
+        },
+        {
+          "key": "8453:0x65a90ecc7026e41373867b5095a0956fdee7437a",
+          "chainId": 8453,
+          "address": "0x65a90ecc7026e41373867b5095a0956fdee7437a",
+          "pt": "0x68c6c5cdce8a54983af6b4ec021a55686a2a2c2d",
+          "factory": "0x81e80a50e56d10c501ff17b5fe2f662bd9ea4590",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 64317289,
+          "blockHash": "0xdfa828220dadb8a14226e8b0114a85e0a3f2fdae0a72bc52c19cd6192153fc49",
+          "transactionHash": "0x1de3403db3c9857aa2393784cc914583cea38e116335af3c57f4b29ca4ac5801",
+          "logIndex": 3,
+          "scalarRoot": "25011733933668203935",
+          "initialAnchor": "1019384693924860117",
+          "lnFeeRateRoot": "7968169649176873",
+          "name": "PLP sUSD.infra 11FEB2027",
+          "expiry": 1802304000,
+          "yt": "0x70b8ee7b16f14b9d5e57edde64d6ceffb5124ea4",
+          "sy": "0x5b5c29f92af0bc2f267c72e4d7a9ea96efc203eb",
+          "createdAt": 1796053833
+        },
+        {
+          "key": "8453:0x1e9cb398c7ca4dd0cc4f2c8d51c8bee4e85f1396",
+          "chainId": 8453,
+          "address": "0x1e9cb398c7ca4dd0cc4f2c8d51c8bee4e85f1396",
+          "pt": "0xc64a394d7969e391ce666c98bb698d3fb5e40a2e",
+          "factory": "0x81e80a50e56d10c501ff17b5fe2f662bd9ea4590",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 64766998,
+          "blockHash": "0x4e6e174c4dc1dc6738c22ffcaf3ab3ecdddb282489a7f16682e4be68c6cbe90f",
+          "transactionHash": "0xb9b65430646202eeac3270ddc5e6b588a65f198d8f185953a49cf2e44f83a7a2",
+          "logIndex": 32,
+          "scalarRoot": "28176265499654490625",
+          "initialAnchor": "1021023545617246197",
+          "lnFeeRateRoot": "7968169649176873",
+          "name": "PLP USD.infra 11FEB2027",
+          "expiry": 1802304000,
+          "yt": "0xb41d8ecea38520cae4fc18ed73710c338c17b00c",
+          "sy": "0x01b955c1ca04e3cf73ecc509f13b27cf622c4828",
+          "createdAt": 1796143775
+        },
+        {
+          "key": "8453:0xbca6c9ded69fdbe22a7df7d8d4188c6a0bb38e05",
+          "chainId": 8453,
+          "address": "0xbca6c9ded69fdbe22a7df7d8d4188c6a0bb38e05",
+          "pt": "0x68c6c5cdce8a54983af6b4ec021a55686a2a2c2d",
+          "factory": "0x81e80a50e56d10c501ff17b5fe2f662bd9ea4590",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 64769167,
+          "blockHash": "0xf65e342744655b1c2d49cc156f3f5e509de34d4370ee6d0f25292080d300fef0",
+          "transactionHash": "0xb727f23bcad8e43dee11925bb6b599439e4674908da7619e52c289b8eae85ecf",
+          "logIndex": 6,
+          "scalarRoot": "16951067910430744489",
+          "initialAnchor": "1027263874185120866",
+          "lnFeeRateRoot": "11928570865273801",
+          "name": "PLP sUSD.infra 11FEB2027",
+          "expiry": 1802304000,
+          "yt": "0x70b8ee7b16f14b9d5e57edde64d6ceffb5124ea4",
+          "sy": "0x5b5c29f92af0bc2f267c72e4d7a9ea96efc203eb",
+          "createdAt": 1796144209
         }
       ]
     },
     {
       "chainId": 9745,
       "complete": true,
-      "indexedThrough": 39077987,
-      "indexedThroughHash": "0x6987252f606a7e4e89803b2df9721c2b4b8f646069b4d23285bb88ad87ec3492",
-      "indexedThroughTimestamp": 1796053623,
+      "indexedThrough": 39190210,
+      "indexedThroughHash": "0x640b767dcc810e75992c674ba18fec29ce2b505949584b526dcd87056accc3ba",
+      "indexedThroughTimestamp": 1796165849,
       "reorgAnchor": {
-        "blockNumber": 39077732,
-        "blockHash": "0x42e5438219b9e5aa656089dadca812ffb9a2ba76bc330214caf9c0ff6780d919"
+        "blockNumber": 39189955,
+        "blockHash": "0xcde49f6b28f72e69e10b1b61592d1f6130fc37d150ce3dc5b9f2940b7ae496d3"
       },
       "factories": [
         {
@@ -18378,7 +18441,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 1887344,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 39077987,
+          "indexedThrough": 39190210,
           "logCount": 19
         },
         {
@@ -18387,7 +18450,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 4278863,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 39077987,
+          "indexedThrough": 39190210,
           "logCount": 19
         }
       ],
@@ -19198,12 +19261,12 @@
     {
       "chainId": 42161,
       "complete": true,
-      "indexedThrough": 528887594,
-      "indexedThroughHash": "0x03a0df8969b25fb0691959de42edaeb916ac41c894c26214234c3eea5a51a700",
-      "indexedThroughTimestamp": 1796053686,
+      "indexedThrough": 529284262,
+      "indexedThroughHash": "0x1abbbfc1386fb0abac397b72cbaedb77e8cc29ddb4670373cb9fd21198af2d46",
+      "indexedThroughTimestamp": 1796165908,
       "reorgAnchor": {
-        "blockNumber": 528887339,
-        "blockHash": "0x96e83c214c5e29b0ddccdee45ead94e564360b5494f76a7befd6d970c46e42c4"
+        "blockNumber": 529284007,
+        "blockHash": "0xa9263977e26e6713385cdfc53666d5b75714e429ccb1909ba9645e62ed7ae5d4"
       },
       "factories": [
         {
@@ -19212,7 +19275,7 @@
           "eventVersion": "v1",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 528887594,
+          "indexedThrough": 529284262,
           "logCount": 27
         },
         {
@@ -19221,7 +19284,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 528887594,
+          "indexedThrough": 529284262,
           "logCount": 40
         },
         {
@@ -19230,7 +19293,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 528887594,
+          "indexedThrough": 529284262,
           "logCount": 3
         },
         {
@@ -19239,7 +19302,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 528887594,
+          "indexedThrough": 529284262,
           "logCount": 52
         },
         {
@@ -19248,7 +19311,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 528887594,
+          "indexedThrough": 529284262,
           "logCount": 32
         }
       ],
