@@ -24,19 +24,19 @@
       42161
     ],
     "totalChains": 6,
-    "marketCount": 1062,
+    "marketCount": 1080,
     "quarantinedLogCount": 0
   },
   "chains": [
     {
       "chainId": 1,
       "complete": true,
-      "indexedThrough": 26571462,
-      "indexedThroughHash": "0x9f5f416b3edf8578a0602b8d820b065294b30aa17700c962ca4a2fac0a6e7772",
-      "indexedThroughTimestamp": 1796563799,
+      "indexedThrough": 26579219,
+      "indexedThroughHash": "0x480a9cc326d2fd56593edc7f855054a16e5289f686fae0fb859e56d2058abf11",
+      "indexedThroughTimestamp": 1796657087,
       "reorgAnchor": {
-        "blockNumber": 26571207,
-        "blockHash": "0x39894630847d957da043a9649f56a46a0ddcdf27664b6b362ce36d028c5380f6"
+        "blockNumber": 26578964,
+        "blockHash": "0xf4b4646eaf8584fff20a88aecdddca7b6da8e461b9c3c6f7adb16913af656c47"
       },
       "factories": [
         {
@@ -45,7 +45,7 @@
           "eventVersion": "v1",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26571462,
+          "indexedThrough": 26579219,
           "logCount": 38
         },
         {
@@ -54,7 +54,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26571462,
+          "indexedThrough": 26579219,
           "logCount": 56
         },
         {
@@ -63,7 +63,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26571462,
+          "indexedThrough": 26579219,
           "logCount": 13
         },
         {
@@ -72,7 +72,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26571462,
+          "indexedThrough": 26579219,
           "logCount": 335
         },
         {
@@ -81,11 +81,11 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 26571462,
-          "logCount": 253
+          "indexedThrough": 26579219,
+          "logCount": 256
         }
       ],
-      "marketCount": 695,
+      "marketCount": 698,
       "quarantinedLogCount": 0,
       "errors": [],
       "markets": [
@@ -14683,18 +14683,81 @@
           "yt": "0x74c7d8a355c5c587b5854751ac28a3a9f80cf24b",
           "sy": "0x9f30507c264cc6eb5be35b18ff9ad7b4539aa920",
           "createdAt": 1796411903
+        },
+        {
+          "key": "1:0xbeb4fdd78491f9f42133123bbad49f569ccc715a",
+          "chainId": 1,
+          "address": "0xbeb4fdd78491f9f42133123bbad49f569ccc715a",
+          "pt": "0x7a3a89715b417b69bf7cb817bcbef52c71e62853",
+          "factory": "0x6d247b1c044fa1e22e6b04fa9f71baf99eb29a9f",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 26575293,
+          "blockHash": "0xd995eb6271a424fa5e5e39770f3eaf4ab93f212546d516a5bf0a872ef33a9ed1",
+          "transactionHash": "0x897b1a4decca097c99e6820cc54a4a94c902d751431bee452f2431b9cfce20cb",
+          "logIndex": 75,
+          "scalarRoot": "32015030738435582135",
+          "initialAnchor": "1028025109475170932",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x6e836d18c36f94a9207f545c4b7087e98f06e881",
+          "sy": "0xe9f5114adaf2dc79c09a56ead055df7c638dcd47",
+          "createdAt": 1796609843
+        },
+        {
+          "key": "1:0x286bb984c3d96d010a6c77bebf1bb53c2a7edf43",
+          "chainId": 1,
+          "address": "0x286bb984c3d96d010a6c77bebf1bb53c2a7edf43",
+          "pt": "0x33b18ef9e83c2339df924ee367177fa8fe1476f1",
+          "factory": "0x6d247b1c044fa1e22e6b04fa9f71baf99eb29a9f",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 26575296,
+          "blockHash": "0x58297e419401fcd9eace224fbe09e50ca4b86edb842977ce3b0c9897b4d85a95",
+          "transactionHash": "0x6b75c4ba4480c3c652793482c057e0ed1840a727b63ead720914ffdbfb8453e9",
+          "logIndex": 82,
+          "scalarRoot": "32015034974566618640",
+          "initialAnchor": "1028024972619790685",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20WithOracleSYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x1c8a579700dfe72f5bd7e02a87f93f3947a5ce73",
+          "sy": "0xb011e0f8f0bb142fe27d984bb6be997782260b1e",
+          "createdAt": 1796609879
+        },
+        {
+          "key": "1:0xda408211fa21d8c2482b40f6a3a7a12a07d0af6e",
+          "chainId": 1,
+          "address": "0xda408211fa21d8c2482b40f6a3a7a12a07d0af6e",
+          "pt": "0xae3c78b9b6b7c47cf1dac536e990fd988eb3a8d2",
+          "factory": "0x6d247b1c044fa1e22e6b04fa9f71baf99eb29a9f",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 26575296,
+          "blockHash": "0x58297e419401fcd9eace224fbe09e50ca4b86edb842977ce3b0c9897b4d85a95",
+          "transactionHash": "0xdcdf539007cd8761cba2a86bde82e4f5ad8d1c5e6455e34dbeef7c22f7169883",
+          "logIndex": 129,
+          "scalarRoot": "32015034974566618640",
+          "initialAnchor": "1028024972619790685",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC4626SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x60167555eaeb64190046c00b830ab958ec1c7c1d",
+          "sy": "0xf9a9cd1cc280e81c6ece6fbbc21313f55aa5e5da",
+          "createdAt": 1796609879
         }
       ]
     },
     {
       "chainId": 56,
       "complete": true,
-      "indexedThrough": 137771758,
-      "indexedThroughHash": "0x0bc7011f81fe05845cd917cb3603fadddbaa9e8a3082ddb910dcf110d999df27",
-      "indexedThroughTimestamp": 1796564079,
+      "indexedThrough": 137978963,
+      "indexedThroughHash": "0xe5b2de4f1245db8e84097aa03a0eab1c40efc42d9c709b6e7d9a25ca06907ddd",
+      "indexedThroughTimestamp": 1796657363,
       "reorgAnchor": {
-        "blockNumber": 137771503,
-        "blockHash": "0xbe9f6e3060952189606c743e6a81726f11700aee73b6fe254f00cacffc0bf563"
+        "blockNumber": 137978708,
+        "blockHash": "0x7a6de2c4fdcd54ed89bec36c82d1d89d6335b7ea7a6fa6a52d6b1f65f9b80d5d"
       },
       "factories": [
         {
@@ -14703,7 +14766,7 @@
           "eventVersion": "v1",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 137771758,
+          "indexedThrough": 137978963,
           "logCount": 3
         },
         {
@@ -14712,7 +14775,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 137771758,
+          "indexedThrough": 137978963,
           "logCount": 2
         },
         {
@@ -14721,7 +14784,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 137771758,
+          "indexedThrough": 137978963,
           "logCount": 2
         },
         {
@@ -14730,7 +14793,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 137771758,
+          "indexedThrough": 137978963,
           "logCount": 32
         },
         {
@@ -14739,11 +14802,11 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 137771758,
-          "logCount": 18
+          "indexedThrough": 137978963,
+          "logCount": 21
         }
       ],
-      "marketCount": 57,
+      "marketCount": 60,
       "quarantinedLogCount": 0,
       "errors": [],
       "markets": [
@@ -15943,18 +16006,81 @@
           "yt": "0x434d5f584c51c729b7dba69f3033ad37c41318f0",
           "sy": "0x27faf900007b4cba7803000251ec96bc69ff1bea",
           "createdAt": 1791860946
+        },
+        {
+          "key": "56:0x8b09401a50d74b46cee40e7c44a8367c944e10e6",
+          "chainId": 56,
+          "address": "0x8b09401a50d74b46cee40e7c44a8367c944e10e6",
+          "pt": "0x8cdb06a5c1de6021b53c4c668b3cd0ef225a54e4",
+          "factory": "0x80ce46449df1c977f6ba60495125ce282f83ddfb",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 137878609,
+          "blockHash": "0x09c1f3b4a3d3190e5d1fce91ab24c9e1e9dcd469517f7f640987d006c408d9ed",
+          "transactionHash": "0x274cf28fcc49b4d455552439ba237f14460b746f0a483add8b94f57b6f24663b",
+          "logIndex": 421,
+          "scalarRoot": "32015306087989698465",
+          "initialAnchor": "1028016213925767915",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xfd5b0f778e8281f8cf8b772f49b0c4b4166cf7a9",
+          "sy": "0x79897baa618ac7e67fbf6dd45eb74ad9075a3f2a",
+          "createdAt": 1796612183
+        },
+        {
+          "key": "56:0xae4ee7a444d1f2a70e66671a41fde2a0f040b030",
+          "chainId": 56,
+          "address": "0xae4ee7a444d1f2a70e66671a41fde2a0f040b030",
+          "pt": "0xa837fbc31d06008a01973df5bbf1ed9d5d44a6bb",
+          "factory": "0x80ce46449df1c977f6ba60495125ce282f83ddfb",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 137878609,
+          "blockHash": "0x09c1f3b4a3d3190e5d1fce91ab24c9e1e9dcd469517f7f640987d006c408d9ed",
+          "transactionHash": "0xbaa3062b9117c77709f40afc78fc98afd63dabb6ed9a2a7e0ff166aca55e75aa",
+          "logIndex": 464,
+          "scalarRoot": "32015306087989698465",
+          "initialAnchor": "1028016213925767915",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20WithOracleSYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x661b1149776ebba060ca3d2aa2c558ce89fbe2cf",
+          "sy": "0x7a02cc22d96aabf151aaaabae3148e5eecc5c2f5",
+          "createdAt": 1796612183
+        },
+        {
+          "key": "56:0x1da7b2680a992b5f9308ac503d3534add1c8df27",
+          "chainId": 56,
+          "address": "0x1da7b2680a992b5f9308ac503d3534add1c8df27",
+          "pt": "0xd06aff6a25b21a6ef2efc76d9f9a69b053d33e66",
+          "factory": "0x80ce46449df1c977f6ba60495125ce282f83ddfb",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 137878609,
+          "blockHash": "0x09c1f3b4a3d3190e5d1fce91ab24c9e1e9dcd469517f7f640987d006c408d9ed",
+          "transactionHash": "0xb1c74a9fe46033b26799892ce9c4bb92adc501f58327a00cd6bf8afac9cc458c",
+          "logIndex": 508,
+          "scalarRoot": "32015306087989698465",
+          "initialAnchor": "1028016213925767915",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC4626SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xc70181e59503cc43dbf9de015164bc24005175d3",
+          "sy": "0x878038d70d4e1a87a13eabfeb63398539490b87e",
+          "createdAt": 1796612183
         }
       ]
     },
     {
       "chainId": 143,
       "complete": true,
-      "indexedThrough": 128450019,
-      "indexedThroughHash": "0x0f3c6ce240a9c89e1a93f121c42f5d45eff31cdfad7b5a0b0fd773d0f94a97ae",
-      "indexedThroughTimestamp": 1796564116,
+      "indexedThrough": 128759208,
+      "indexedThroughHash": "0x88f282759e34583dc9ef4bc1f33c11e4a2720b67606262bc833be533a3712263",
+      "indexedThroughTimestamp": 1796657403,
       "reorgAnchor": {
-        "blockNumber": 128449764,
-        "blockHash": "0x021c3f783cdd575c5858a3bfec7605e8280007cd993f91e06234f7e03e823608"
+        "blockNumber": 128758953,
+        "blockHash": "0xa6309b62bf7ff1d162e8c88c6f34844c84f18e967a11f03cd8a7803c50f00acd"
       },
       "factories": [
         {
@@ -15963,11 +16089,11 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 128450019,
-          "logCount": 25
+          "indexedThrough": 128759208,
+          "logCount": 28
         }
       ],
-      "marketCount": 25,
+      "marketCount": 28,
       "quarantinedLogCount": 0,
       "errors": [],
       "markets": [
@@ -16495,18 +16621,81 @@
           "yt": "0xe7775970357541ee6ee7e884dc760c2a5b904618",
           "sy": "0x4df8a87f747e475123b0de30814d43b5680cecf5",
           "createdAt": 1795624719
+        },
+        {
+          "key": "143:0x41759be3f0b0bacc7319382e2dbd66e5784e43db",
+          "chainId": 143,
+          "address": "0x41759be3f0b0bacc7319382e2dbd66e5784e43db",
+          "pt": "0x0531532e54a8008a0a6e386fbf01d04b007a8613",
+          "factory": "0xa3cb62a49b66eb2536cf6f3c7ac82293784888a3",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 128601634,
+          "blockHash": "0x093dde2e31238a951fd46320781e9e241c58207723375b57ce8b6d1cd4c3ea27",
+          "transactionHash": "0x26023e14de876a9e76fa94c99486fc46241c58e31517db6919bda32265e8b48a",
+          "logIndex": 167,
+          "scalarRoot": "32015031562127689313",
+          "initialAnchor": "1028025082864400656",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xa5f3585ff776ce61833dc2a67c2296277bc6b096",
+          "sy": "0xe7bd15768b8e4e687c66b8a2ee8e306a7bf4118d",
+          "createdAt": 1796609850
+        },
+        {
+          "key": "143:0x7314846235368af64b235d128dd4a1478cffc1e9",
+          "chainId": 143,
+          "address": "0x7314846235368af64b235d128dd4a1478cffc1e9",
+          "pt": "0x696f70050e4af0f8516327ef9e71a16cf8289468",
+          "factory": "0xa3cb62a49b66eb2536cf6f3c7ac82293784888a3",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 128601640,
+          "blockHash": "0xefa4755b0298a25778674e8493e659093302e680a6321713b14a94cbb6a83326",
+          "transactionHash": "0x872221d82553bc5671607219dc2a422e285250ea94b6c5eb964197e15f24b797",
+          "logIndex": 30,
+          "scalarRoot": "32015031679797992776",
+          "initialAnchor": "1028025079062862120",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20WithOracleSYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x27b7eede0d4e3cd728d01756414ace77e11ebaf2",
+          "sy": "0xe82c05fe97503842387e0228f20b0fedd83d9a5f",
+          "createdAt": 1796609851
+        },
+        {
+          "key": "143:0x6745e3af0cc077e9ae3720e4ea65487098f8be71",
+          "chainId": 143,
+          "address": "0x6745e3af0cc077e9ae3720e4ea65487098f8be71",
+          "pt": "0xc1cb3d2d43a1be51cf3a5ddf56252dd6efef9f91",
+          "factory": "0xa3cb62a49b66eb2536cf6f3c7ac82293784888a3",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 128601646,
+          "blockHash": "0xf48b6eb09b54fcfaa62036165f152cf4796c992769365761493e36874997db6e",
+          "transactionHash": "0x8ee8baec586f11f28e1d89ff704fe6510d4cba31cbce9df4664aa2c0a40b9301",
+          "logIndex": 38,
+          "scalarRoot": "32015031915138598096",
+          "initialAnchor": "1028025071459785104",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC4626SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xe817e148e9d2bf1f790b4eb5843c116765173059",
+          "sy": "0x47743a9203e636674467ff58b7ab0ae0ee6f97cb",
+          "createdAt": 1796609853
         }
       ]
     },
     {
       "chainId": 8453,
       "complete": true,
-      "indexedThrough": 66868725,
-      "indexedThroughHash": "0xc3f815d89a507b4b3164b25172e467133008eb403f9e85eaa7ba2a79c114bbe0",
-      "indexedThroughTimestamp": 1796564120,
+      "indexedThrough": 67335164,
+      "indexedThroughHash": "0x10334c5971e599bbf142e9143dddb60fd3b708eb2908d8c009037ad236f21eba",
+      "indexedThroughTimestamp": 1796657408,
       "reorgAnchor": {
-        "blockNumber": 66868470,
-        "blockHash": "0xd2dd04622be04747785202879d15063d25110007e47b624b3393afa6c32baf38"
+        "blockNumber": 67334909,
+        "blockHash": "0x9a471dd9fb7b7cfaf579eb0a0e07c6e477d946c8b907b53e534f3098a8120a96"
       },
       "factories": [
         {
@@ -16515,7 +16704,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 22350352,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 66868725,
+          "indexedThrough": 67335164,
           "logCount": 48
         },
         {
@@ -16524,11 +16713,11 @@
           "eventVersion": "v3+",
           "deploymentBlock": 37206684,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 66868725,
-          "logCount": 45
+          "indexedThrough": 67335164,
+          "logCount": 48
         }
       ],
-      "marketCount": 93,
+      "marketCount": 96,
       "quarantinedLogCount": 0,
       "errors": [],
       "markets": [
@@ -18484,18 +18673,81 @@
           "yt": "0xfadb3112b634051b123653f8edca6568a0807ac7",
           "sy": "0x3144ae64456a28bc55f19d0f76d6bbbd8a70da66",
           "createdAt": 1796373639
+        },
+        {
+          "key": "8453:0x905a38c8d954f2c71d12aec0d03e1f544b6aa658",
+          "chainId": 8453,
+          "address": "0x905a38c8d954f2c71d12aec0d03e1f544b6aa658",
+          "pt": "0xea6bd3db2763e15945c15529494d87af04f8c651",
+          "factory": "0x81e80a50e56d10c501ff17b5fe2f662bd9ea4590",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 67109057,
+          "blockHash": "0xb0f2716eb98f1224147ee66f60e536f494dbf0eac289381f504b19ccfe0d393f",
+          "transactionHash": "0x371b189fb2f7c13c2c7f4ae603f18979acc8f236050b97688c6dfbca8ebc3d4f",
+          "logIndex": 4,
+          "scalarRoot": "32015306558674500986",
+          "initialAnchor": "1028016198719788058",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xe084b5384a5236333077e979a4295f3d31747784",
+          "sy": "0x122b0b5d0c88840017896381816a8b03bec4806d",
+          "createdAt": 1796612187
+        },
+        {
+          "key": "8453:0xfc409038f302cd7268ed0a85f6074fa8987ea611",
+          "chainId": 8453,
+          "address": "0xfc409038f302cd7268ed0a85f6074fa8987ea611",
+          "pt": "0x1914c9df2a56f02139c666daffb782cd04d73620",
+          "factory": "0x81e80a50e56d10c501ff17b5fe2f662bd9ea4590",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 67109069,
+          "blockHash": "0x7f53530b9f667a630000f39cf8e8cf9ace5cf799387c999fdb0c27cc8e5e459f",
+          "transactionHash": "0x7c0530b6bfe9267c33059eddf45e8aedfb263c55ab2299d1991941f7f476b7fe",
+          "logIndex": 327,
+          "scalarRoot": "32015306794016903419",
+          "initialAnchor": "1028016191116798241",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20WithOracleSYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xe2497335beff1357adcb2e88fe81cbf507f2761d",
+          "sy": "0x9ef16573f98543066faaadcd52a896c42fefd678",
+          "createdAt": 1796612189
+        },
+        {
+          "key": "8453:0x4b89ffafdf1b1a5ecaf3ec800660a587f254690a",
+          "chainId": 8453,
+          "address": "0x4b89ffafdf1b1a5ecaf3ec800660a587f254690a",
+          "pt": "0x268f936b60686cb66b6547fa739747b635c6e2c5",
+          "factory": "0x81e80a50e56d10c501ff17b5fe2f662bd9ea4590",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 67109093,
+          "blockHash": "0x521f1bfc28d66f05410c5a18b903082f89fe79c7f30ef8c99f37c3a88516ee59",
+          "transactionHash": "0xd9bd4155e3afc62866b82686dac11583962f3bcc74c1ab83b5b92b0d86fa52a8",
+          "logIndex": 61,
+          "scalarRoot": "32015307382372918812",
+          "initialAnchor": "1028016172109324026",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC4626SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xfa53b6acd565a7c7e3b16bc49442ea0127fa055d",
+          "sy": "0xbbe895c942a6da17e9381325b7ee41a60ced6fb5",
+          "createdAt": 1796612194
         }
       ]
     },
     {
       "chainId": 9745,
       "complete": true,
-      "indexedThrough": 39588643,
-      "indexedThroughHash": "0x5e5d89d7ed8490057e3a69c30eae3538ee252d1d42ad6b929c3206e962f5860b",
-      "indexedThroughTimestamp": 1796564314,
+      "indexedThrough": 39681965,
+      "indexedThroughHash": "0x1cbace706acb3982e9c33d19ac833cd42eb18b402a919c49c083be3b1d89273b",
+      "indexedThroughTimestamp": 1796657636,
       "reorgAnchor": {
-        "blockNumber": 39588388,
-        "blockHash": "0x74ffe1e62f3b79d30943282400c46d922fcebb59415355c87e44095ab582630d"
+        "blockNumber": 39681710,
+        "blockHash": "0x60212bca259ed1cbd46d77103f97d5fe9668a8d0942c4bc7d2e8fb4f85441071"
       },
       "factories": [
         {
@@ -18504,7 +18756,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 1887344,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 39588643,
+          "indexedThrough": 39681965,
           "logCount": 19
         },
         {
@@ -18513,11 +18765,11 @@
           "eventVersion": "v3+",
           "deploymentBlock": 4278863,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 39588643,
-          "logCount": 19
+          "indexedThrough": 39681965,
+          "logCount": 22
         }
       ],
-      "marketCount": 38,
+      "marketCount": 41,
       "quarantinedLogCount": 0,
       "errors": [],
       "markets": [
@@ -19318,18 +19570,81 @@
           "yt": "0xba0f9813b99ad5dcceda0338d7803a4704d01a32",
           "sy": "0xa2316c7caf0632b2cf6936be798c22c2f6b0d2e8",
           "createdAt": 1787539401
+        },
+        {
+          "key": "9745:0x1f1860ba93b6d9c81c433727dea6b607a80a57c7",
+          "chainId": 9745,
+          "address": "0x1f1860ba93b6d9c81c433727dea6b607a80a57c7",
+          "pt": "0x51b6c0eff41fab5d91534edfc1089d5d3104312d",
+          "factory": "0x84a240fa784e7f03cb99ba3716065961c5d0d531",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 39634207,
+          "blockHash": "0x2e15a7291ab79d31f09080451b8bc085885f473b5d542979303806879c88b017",
+          "transactionHash": "0x5049a5a7354df2d0aaddf849f2aa187ae1848f2e39ca232d236b24e0506c8b3d",
+          "logIndex": 13,
+          "scalarRoot": "32015034856896304934",
+          "initialAnchor": "1028024976421328699",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x5afedd9e81b29821709e4412a474b2f05743acbb",
+          "sy": "0x23a052dfcabd4fa7bd52e7e67e0fb0ee596e7383",
+          "createdAt": 1796609878
+        },
+        {
+          "key": "9745:0xcaf3c884b73dd36a8fdbd391413fddd3fa043cf6",
+          "chainId": 9745,
+          "address": "0xcaf3c884b73dd36a8fdbd391413fddd3fa043cf6",
+          "pt": "0xb8c9bd0b283a29806f270343629889545f40f993",
+          "factory": "0x84a240fa784e7f03cb99ba3716065961c5d0d531",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 39634208,
+          "blockHash": "0x7238695c7b62c17d98d61a7ef76040520a6c3d2e0c09f091957be0bb7ff7a74a",
+          "transactionHash": "0x1a8c4e806a4bdb9e18ce0415cc6c8217c7cb8d545e0e1a750127e11147c3cb96",
+          "logIndex": 9,
+          "scalarRoot": "32015034974566618640",
+          "initialAnchor": "1028024972619790685",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20WithOracleSYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xd453a70fbc90103eb2df93e2e6682a7b505b6846",
+          "sy": "0xa809c9814d04282490c0078200a7597452a9452d",
+          "createdAt": 1796609879
+        },
+        {
+          "key": "9745:0x25beb13417a45f2118bdc0e6849a53a0251ce43e",
+          "chainId": 9745,
+          "address": "0x25beb13417a45f2118bdc0e6849a53a0251ce43e",
+          "pt": "0x02d410925a3b3c486e2b6ed23842c7a80a60354a",
+          "factory": "0x84a240fa784e7f03cb99ba3716065961c5d0d531",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 39634209,
+          "blockHash": "0xe5fb38ed1f18c947df2864c8ec9b6e1e8f8f2478f31831770c07e241bb460f50",
+          "transactionHash": "0x0116e7f8f1a84e1c22f41e25dbe77ffc4343191af1a74a374b69727d4d94ab8e",
+          "logIndex": 15,
+          "scalarRoot": "32015035092236931381",
+          "initialAnchor": "1028024968818252690",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC4626SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x26dafba2a5b05397e2d34fc93c98b96fba703032",
+          "sy": "0x7a657c50c6b640ecaab7bb8dad86344169bf8c16",
+          "createdAt": 1796609880
         }
       ]
     },
     {
       "chainId": 42161,
       "complete": true,
-      "indexedThrough": 530796253,
-      "indexedThroughHash": "0x49f172db952503d73839712b93258526cd8d104559e0c0958d2d38505bc909e6",
-      "indexedThroughTimestamp": 1796564380,
+      "indexedThrough": 531147503,
+      "indexedThroughHash": "0xccbc9e64712ec0ea05ffe8a4ddaf5bd4341c4a7dc26e502fac8f20083edb4431",
+      "indexedThroughTimestamp": 1796657719,
       "reorgAnchor": {
-        "blockNumber": 530795998,
-        "blockHash": "0xac95bb03961209727c8c44843b654f023ebc9ddf3e7b5d98f8bc251882a9fcb6"
+        "blockNumber": 531147248,
+        "blockHash": "0x7c78c6ae8cb5623d7827c48520518293608e5592a0ca0f6c35e86c3cac3c1152"
       },
       "factories": [
         {
@@ -19338,7 +19653,7 @@
           "eventVersion": "v1",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 530796253,
+          "indexedThrough": 531147503,
           "logCount": 27
         },
         {
@@ -19347,7 +19662,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 530796253,
+          "indexedThrough": 531147503,
           "logCount": 40
         },
         {
@@ -19356,7 +19671,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 530796253,
+          "indexedThrough": 531147503,
           "logCount": 3
         },
         {
@@ -19365,7 +19680,7 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 530796253,
+          "indexedThrough": 531147503,
           "logCount": 52
         },
         {
@@ -19374,11 +19689,11 @@
           "eventVersion": "v3+",
           "deploymentBlock": 0,
           "startBlockSource": "checkpoint",
-          "indexedThrough": 530796253,
-          "logCount": 32
+          "indexedThrough": 531147503,
+          "logCount": 35
         }
       ],
-      "marketCount": 154,
+      "marketCount": 157,
       "quarantinedLogCount": 0,
       "errors": [],
       "markets": [
@@ -22615,6 +22930,69 @@
           "yt": "0xc85ca6e9795e8efdf751652b08879634d87d1561",
           "sy": "0x197f509309bcef303da7bc96f0e594895170d8a4",
           "createdAt": 1792561663
+        },
+        {
+          "key": "42161:0xd35117eb44ab67f05676f85d66b0c75b1161240e",
+          "chainId": 42161,
+          "address": "0xd35117eb44ab67f05676f85d66b0c75b1161240e",
+          "pt": "0x7b159afbff26cd80726ec46328196f60b27398d9",
+          "factory": "0x49f2f7002669e0e4425fa0203975625ab4af3143",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 530964331,
+          "blockHash": "0xbe1477587feb3191a427d933c183ba7e47ff4bdd37c9628f074da9c4ccd11164",
+          "transactionHash": "0x4766f86d1d303cd9c1da18c70343edab0763f26a8fec9b552239baaa46266f1a",
+          "logIndex": 16,
+          "scalarRoot": "32015030385424685451",
+          "initialAnchor": "1028025120879787044",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0xcc1ccc55078439d6f1c5c6d1f995df982f5c8a73",
+          "sy": "0x611fcc0350b493907de7ee010d1061933bd9e742",
+          "createdAt": 1796609840
+        },
+        {
+          "key": "42161:0x7205c2dcce7ec88806feaf3ca8ec93e6cae99a1c",
+          "chainId": 42161,
+          "address": "0x7205c2dcce7ec88806feaf3ca8ec93e6cae99a1c",
+          "pt": "0x3735936eb6611ddb7fde0d309684040548da648c",
+          "factory": "0x49f2f7002669e0e4425fa0203975625ab4af3143",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 530964334,
+          "blockHash": "0x6b87e64a0fc83d4f51b89ed0b86d3a093d8c86fc49a748b8e558b84db9c15406",
+          "transactionHash": "0x2056df0e805f6d49c6213ab3269e25e826278c343f45e5818440e5f3c3b06568",
+          "logIndex": 34,
+          "scalarRoot": "32015030503094984093",
+          "initialAnchor": "1028025117078248321",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC20WithOracleSYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x7ae61a4809d9214b34dc68e17820ce1caedd7a73",
+          "sy": "0x797f9d67a878250e0aa572c41a8a4e862ad09d5c",
+          "createdAt": 1796609841
+        },
+        {
+          "key": "42161:0xa56ccbd86336b0a39333e4c1e902577bc2ed6a1b",
+          "chainId": 42161,
+          "address": "0xa56ccbd86336b0a39333e4c1e902577bc2ed6a1b",
+          "pt": "0xe610a2010b8787a1aa9198fbe22393a0df1a37b5",
+          "factory": "0x49f2f7002669e0e4425fa0203975625ab4af3143",
+          "factoryGeneration": "V6",
+          "eventVersion": "v3+",
+          "blockNumber": 530964342,
+          "blockHash": "0x110c30db661d32e74951272c698e87c55d8fa1f60bbede21d0074182b621f10e",
+          "transactionHash": "0x0cdec1fa868a176d09eb8589da30982de802c4fc8aab737076da60e54c278961",
+          "logIndex": 23,
+          "scalarRoot": "32015030738435582135",
+          "initialAnchor": "1028025109475170932",
+          "lnFeeRateRoot": "999500333083533",
+          "name": "PLP Test PendleCommonERC4626SYUpg 4MAR2027",
+          "expiry": 1804118400,
+          "yt": "0x56b78fc2bc21c14c4a678e6dfcfe5211fc5c236d",
+          "sy": "0xc93374d3044e61743547c1845071e94f6fd5123b",
+          "createdAt": 1796609843
         }
       ]
     }
